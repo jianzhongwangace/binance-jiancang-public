@@ -1,5 +1,6 @@
 {
     "updatedAt":  "2026-12-09T15:43:47+08:00",
+    "error":  "基础连接已经关闭: 发送时发生错误。",
     "account":  {
                     "walletBalance":  3242.44719054,
                     "totalWalletBalance":  3242.44719054,
