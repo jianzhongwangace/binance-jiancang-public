@@ -1,14 +1,14 @@
 {
-    "updatedAt":  "2026-12-13T02:46:10+08:00",
+    "updatedAt":  "2026-12-13T02:50:11+08:00",
     "account":  {
                     "walletBalance":  4721.3038059,
                     "totalWalletBalance":  4721.3038059,
-                    "totalUnrealizedProfit":  -2280.2478826,
-                    "totalMarginBalance":  2441.0559233,
-                    "totalPositionInitialMargin":  2711.94948341,
+                    "totalUnrealizedProfit":  -2281.43969984,
+                    "totalMarginBalance":  2439.86410606,
+                    "totalPositionInitialMargin":  2711.71111996,
                     "availableBalance":  0,
                     "totalRealizedPnl":  0.0228,
-                    "totalFeePaid":  -6.3422044600000005
+                    "totalFeePaid":  -6.3422044600000014
                 },
     "positions":  {
                       "TSLAUSDT":  {
@@ -18,10 +18,10 @@
                                        "side":  "long",
                                        "leverage":  5,
                                        "liqPrice":  290.73177252,
-                                       "markPrice":  351.78,
-                                       "unRealizedProfit":  -112.17239998,
-                                       "initialMargin":  255.39227999999997,
-                                       "notional":  1276.9614,
+                                       "markPrice":  351.65,
+                                       "unRealizedProfit":  -112.64429998,
+                                       "initialMargin":  255.29789999999997,
+                                       "notional":  1276.4895,
                                        "mode":  "isolated",
                                        "realizedPnl":  0.0228,
                                        "feePaid":  -0.56185991,
@@ -41,8 +41,8 @@
                                        "notional":  4825.977,
                                        "mode":  "isolated",
                                        "realizedPnl":  0,
-                                       "feePaid":  -2.7059386699999997,
-                                       "fundingFee":  -62.139166660000008,
+                                       "feePaid":  -2.70593867,
+                                       "fundingFee":  -62.13916666,
                                        "feeRate":  0.0004
                                    },
                       "GOOGLUSDT":  {
@@ -59,7 +59,7 @@
                                         "mode":  "isolated",
                                         "realizedPnl":  0,
                                         "feePaid":  -1.42240075,
-                                        "fundingFee":  -34.061817930000011,
+                                        "fundingFee":  -34.06181793,
                                         "feeRate":  0.0004
                                     },
                       "METAUSDT":  {
@@ -69,14 +69,14 @@
                                        "side":  "long",
                                        "leverage":  5,
                                        "liqPrice":  534.39919585,
-                                       "markPrice":  691.04366364,
-                                       "unRealizedProfit":  12.48005373,
-                                       "initialMargin":  134.062470746,
-                                       "notional":  670.31235373,
+                                       "markPrice":  691.00371098,
+                                       "unRealizedProfit":  12.44129965,
+                                       "initialMargin":  134.05471993,
+                                       "notional":  670.27359965,
                                        "mode":  "isolated",
                                        "realizedPnl":  0,
                                        "feePaid":  -0.26313292,
-                                       "fundingFee":  -2.7225442500000012,
+                                       "fundingFee":  -2.72254425,
                                        "feeRate":  0.0004
                                    },
                       "OPENAIUSDT":  {
@@ -86,14 +86,14 @@
                                          "side":  "long",
                                          "leverage":  5,
                                          "liqPrice":  1023.76220386,
-                                         "markPrice":  1378.83421053,
-                                         "unRealizedProfit":  -50.61293683,
-                                         "initialMargin":  135.12575263000002,
-                                         "notional":  675.62876315,
+                                         "markPrice":  1378.22571429,
+                                         "unRealizedProfit":  -50.91109999,
+                                         "initialMargin":  135.06612,
+                                         "notional":  675.3306,
                                          "mode":  "isolated",
                                          "realizedPnl":  0,
                                          "feePaid":  -0.29049668,
-                                         "fundingFee":  -4.7000176999999983,
+                                         "fundingFee":  -4.7000177,
                                          "feeRate":  0.0004
                                      },
                       "SPCXUSDT":  {
@@ -103,13 +103,13 @@
                                        "side":  "long",
                                        "leverage":  5,
                                        "liqPrice":  112.24984431,
-                                       "markPrice":  145.05,
-                                       "unRealizedProfit":  31.76860007,
-                                       "initialMargin":  555.5415,
-                                       "notional":  2777.7075,
+                                       "markPrice":  145.03,
+                                       "unRealizedProfit":  31.38560007,
+                                       "initialMargin":  555.46490000000006,
+                                       "notional":  2777.3245,
                                        "mode":  "isolated",
                                        "realizedPnl":  0,
-                                       "feePaid":  -1.0983755300000004,
+                                       "feePaid":  -1.09837553,
                                        "fundingFee":  -10.39282002,
                                        "feeRate":  0.0004
                                    }
