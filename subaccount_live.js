@@ -1,14 +1,14 @@
 window.__BINANCE_SUBACCOUNT__={
-    "updatedAt":  "2026-12-13T08:35:40+08:00",
+    "updatedAt":  "2026-12-13T08:39:40+08:00",
     "account":  {
                     "walletBalance":  4721.27019531,
                     "totalWalletBalance":  4721.27019531,
-                    "totalUnrealizedProfit":  -2311.91710779,
-                    "totalMarginBalance":  2409.35308752,
-                    "totalPositionInitialMargin":  2705.61563834,
+                    "totalUnrealizedProfit":  -2312.89876771,
+                    "totalMarginBalance":  2408.3714276,
+                    "totalPositionInitialMargin":  2705.41930638,
                     "availableBalance":  0,
                     "totalRealizedPnl":  0.0228,
-                    "totalFeePaid":  -6.3422044600000005
+                    "totalFeePaid":  -6.3422044600000014
                 },
     "positions":  {
                       "TSLAUSDT":  {
@@ -41,8 +41,8 @@ window.__BINANCE_SUBACCOUNT__={
                                        "notional":  4820.699,
                                        "mode":  "isolated",
                                        "realizedPnl":  0,
-                                       "feePaid":  -2.7059386699999997,
-                                       "fundingFee":  -62.139166660000008,
+                                       "feePaid":  -2.70593867,
+                                       "fundingFee":  -62.13916666,
                                        "feeRate":  0.0004
                                    },
                       "GOOGLUSDT":  {
@@ -52,14 +52,14 @@ window.__BINANCE_SUBACCOUNT__={
                                         "side":  "long",
                                         "leverage":  5,
                                         "liqPrice":  226.52315389,
-                                        "markPrice":  270.43,
-                                        "unRealizedProfit":  -235.12149994,
-                                        "initialMargin":  664.17608,
-                                        "notional":  3320.8804,
+                                        "markPrice":  270.44405116,
+                                        "unRealizedProfit":  -234.9489517,
+                                        "initialMargin":  664.210589648,
+                                        "notional":  3321.05294824,
                                         "mode":  "isolated",
                                         "realizedPnl":  0,
                                         "feePaid":  -1.42240075,
-                                        "fundingFee":  -34.061817930000011,
+                                        "fundingFee":  -34.06181793,
                                         "feeRate":  0.0004
                                     },
                       "METAUSDT":  {
@@ -69,14 +69,14 @@ window.__BINANCE_SUBACCOUNT__={
                                        "side":  "long",
                                        "leverage":  5,
                                        "liqPrice":  534.39919585,
-                                       "markPrice":  689.69,
-                                       "unRealizedProfit":  11.167,
-                                       "initialMargin":  133.79986,
-                                       "notional":  668.9993,
+                                       "markPrice":  689.85,
+                                       "unRealizedProfit":  11.3222,
+                                       "initialMargin":  133.83089999999999,
+                                       "notional":  669.1545,
                                        "mode":  "isolated",
                                        "realizedPnl":  0,
                                        "feePaid":  -0.26313292,
-                                       "fundingFee":  -2.7225442500000012,
+                                       "fundingFee":  -2.72254425,
                                        "feeRate":  0.0004
                                    },
                       "OPENAIUSDT":  {
@@ -86,14 +86,14 @@ window.__BINANCE_SUBACCOUNT__={
                                          "side":  "long",
                                          "leverage":  5,
                                          "liqPrice":  1023.8325557,
-                                         "markPrice":  1365.49090909,
-                                         "unRealizedProfit":  -57.15115454,
-                                         "initialMargin":  133.81810909,
-                                         "notional":  669.09054545,
+                                         "markPrice":  1364.20833333,
+                                         "unRealizedProfit":  -57.77961666,
+                                         "initialMargin":  133.692416666,
+                                         "notional":  668.46208333,
                                          "mode":  "isolated",
                                          "realizedPnl":  0,
                                          "feePaid":  -0.29049668,
-                                         "fundingFee":  -4.7336282899999986,
+                                         "fundingFee":  -4.73362829,
                                          "feeRate":  0.0004
                                      },
                       "SPCXUSDT":  {
@@ -103,13 +103,13 @@ window.__BINANCE_SUBACCOUNT__={
                                        "side":  "long",
                                        "leverage":  5,
                                        "liqPrice":  112.24984431,
-                                       "markPrice":  144.88423218,
-                                       "unRealizedProfit":  28.59414632,
-                                       "initialMargin":  554.906609248,
-                                       "notional":  2774.53304624,
+                                       "markPrice":  144.84867364,
+                                       "unRealizedProfit":  27.91320028,
+                                       "initialMargin":  554.77042004000009,
+                                       "notional":  2773.8521002,
                                        "mode":  "isolated",
                                        "realizedPnl":  0,
-                                       "feePaid":  -1.0983755300000004,
+                                       "feePaid":  -1.09837553,
                                        "fundingFee":  -10.39282002,
                                        "feeRate":  0.0004
                                    }
