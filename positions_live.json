@@ -1,6 +1,6 @@
 {
     "updatedAt":  "2026-12-14T12:36:17+08:00",
-    "error":  "基础连接已经关闭: 发送时发生错误。",
+    "error":  "远程服务器返回错误: (451)。",
     "account":  {
                     "walletBalance":  3236.71867258,
                     "totalWalletBalance":  3236.71867258,
