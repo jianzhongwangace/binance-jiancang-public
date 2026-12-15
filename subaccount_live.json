@@ -1,6 +1,6 @@
 {
     "updatedAt":  "2026-12-16T02:31:49+08:00",
-    "error":  "无法连接到远程服务器",
+    "error":  "远程服务器返回错误: (451)。",
     "account":  {
                     "walletBalance":  4717.878268,
                     "totalWalletBalance":  4717.878268,
