@@ -1,6 +1,6 @@
 window.__BINANCE_SUBACCOUNT__={
     "updatedAt":  "2026-12-15T16:24:16+08:00",
-    "error":  "基础连接已经关闭: 发送时发生错误。",
+    "error":  "无法连接到远程服务器",
     "account":  {
                     "walletBalance":  4718.86224669,
                     "totalWalletBalance":  4718.86224669,
